@@ -2,8 +2,6 @@
 
 **Recherche d'indicateurs de compromission en lecture seule — suite [Établi](https://github.com/maxb1906/etabli) (réponse à incident).**
 
-Nom provisoire (autres propositions : Sonde, Tarière). Cadrage : `docs/cadrages/furet.md` de l'espace des pistes.
-
 - **IOC** : fichiers texte, un indicateur par ligne (`#` commentaire, libellé après tabulation ou `;`) — MD5, SHA-1, SHA-256
   (type déduit de la longueur), noms de fichiers (`mimikatz.exe` ou `nom: Rapport final.docm`).
 - **Règles YARA**, sous-ensemble en Go pur (pas de libyara) : chaînes texte (`nocase wide ascii fullword private`),
